@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://aliskeps.com"><img src="assets/header.svg" alt="Mansoor Ali: software engineer in Manchester. Backend systems, data pipelines and tools for testing language models." width="100%"></a>
+  <a href="https://aliskeps.com"><img src="assets/header.svg" alt="Mansoor Ali: software engineer in Manchester. Web apps, data pipelines and tools for testing language models." width="100%"></a>
 </p>
 
 ### Selected work
