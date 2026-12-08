@@ -18,9 +18,9 @@ Python · SQL / PostgreSQL · TypeScript · React / Next.js · C# · FastAPI · 
 
 ### Outside work
 
-Photography · Astronomy · AI and machine learning · Cybersecurity · Calisthenics · Greek mythology · Rabbit holes in science, philosophy and art · Tinkering and self-hosting · Problem solving on [LeetCode](https://leetcode.com/u/skeps/)
+Nature photography · Astronomy · AI and machine learning · Cybersecurity · Calisthenics · Greek mythology · Rabbit holes into niche topics · Tinkering and self-hosting · Problem solving on [LeetCode](https://leetcode.com/u/skeps/)
 
-Reading: *Crime and Punishment* by Dostoevsky · Languages: English, Italian, Urdu, Punjabi
+Reading: *Crime and Punishment* by Dostoevsky · Languages: English, Italian, Urdu, Punjabi, learning French
 
 ### Contact
 
