@@ -18,4 +18,4 @@ Python · SQL / PostgreSQL · TypeScript · React / Next.js · C# · FastAPI · 
 
 ### Contact
 
-[aliskeps.com](https://aliskeps.com) · [LinkedIn](https://www.linkedin.com/in/skeps/) · [aliskepss@gmail.com](mailto:aliskepss@gmail.com)
+[aliskeps.com](https://aliskeps.com) · [LinkedIn](https://www.linkedin.com/in/skeps/) · [LeetCode](https://leetcode.com/u/skeps/) · [aliskepss@gmail.com](mailto:aliskepss@gmail.com)
