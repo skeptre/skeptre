@@ -16,6 +16,12 @@
 
 Python · SQL / PostgreSQL · TypeScript · React / Next.js · C# · FastAPI · Prefect · Git and GitHub Actions · Cloudflare Workers
 
+### Outside work
+
+Photography · Astronomy · AI and machine learning · Cybersecurity · Calisthenics · Greek mythology · Rabbit holes in science, philosophy and art · Tinkering and self-hosting · Problem solving on [LeetCode](https://leetcode.com/u/skeps/)
+
+Reading: *Crime and Punishment* by Dostoevsky · Languages: English, Italian, Urdu, Punjabi
+
 ### Contact
 
 [aliskeps.com](https://aliskeps.com) · [LinkedIn](https://www.linkedin.com/in/skeps/) · [LeetCode](https://leetcode.com/u/skeps/) · [aliskepss@gmail.com](mailto:aliskepss@gmail.com)
