@@ -9,12 +9,11 @@
 | 01 | [**Retail & Operations Intelligence Platform**](https://github.com/skeptre/retail-ops-platform) | Batch ELT pipeline that moves 50,000 transactions for 10 stores through bronze, silver and gold PostgreSQL schemas, with quality gates, served through FastAPI. | Python · PostgreSQL · Prefect · FastAPI |
 | 02 | [**Activity Tracker**](https://github.com/skeptre/activity-tracker-frontend) | Cross-platform step tracker with activity rings, workouts and a leaderboard. Year 2 team project, frontend redesigned in 2026. [Try the demo](https://activity-tracker.aliskepss.workers.dev). | React Native · Expo · TypeScript |
 | 03 | [**aliskeps.com**](https://github.com/skeptre/skeps) | My portfolio and notes, built on Next.js and served from Cloudflare Workers. | Next.js · TypeScript · Cloudflare |
-| 04 | **Relay** | Open-source webhook relay: accept an event once, deliver it reliably, show what happened. In progress. | C# · ASP.NET Core · PostgreSQL |
-| 05 | [**LeetCode**](https://github.com/skeptre/LeetCode) | Interview practice in Python, synced as I solve. | Python |
+| 04 | [**LeetCode**](https://github.com/skeptre/LeetCode) | Interview practice in Python, synced as I solve. | Python |
 
 ### Tools I use
 
-Python · SQL / PostgreSQL · TypeScript · React / Next.js · C# · FastAPI · Prefect · Git and GitHub Actions · Cloudflare Workers
+Python · SQL / PostgreSQL · TypeScript · React / Next.js · FastAPI · Prefect · Git and GitHub Actions · Cloudflare Workers
 
 ### Outside work
 
