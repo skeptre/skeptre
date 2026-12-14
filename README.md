@@ -7,7 +7,7 @@
 | | Project | What it is | Stack |
 |---|---|---|---|
 | 01 | [**GB Grid Data Pipeline**](https://github.com/skeptre/gb-grid-pipeline) | ELT pipeline that ingests Great Britain electricity data from the Elexon and NESO APIs into PostgreSQL on Azure, with dbt and pytest tests, run by GitHub Actions. In progress. | Python · SQL · dbt · PostgreSQL · Azure |
-| 02 | [**Retail & Operations Intelligence Platform**](https://github.com/skeptre/retail-ops-platform) | Batch ELT pipeline that moves 50,000 generated transactions for 10 stores through bronze, silver and gold PostgreSQL schemas, with quality gates, served through FastAPI. | Python · PostgreSQL · Prefect · FastAPI |
+| 02 | [**Retail & Operations Intelligence Platform**](https://github.com/skeptre/retail-ops-platform) | Batch ELT pipeline for real retail data (UCI Online Retail II, about 1.07M invoice lines) through bronze, silver and gold PostgreSQL layers, with a rollback-on-failure quality gate, served through FastAPI. | Python · PostgreSQL · Prefect · FastAPI |
 | 03 | [**Bug Squad**](https://github.com/skeptre/bug-squad) | AI agents that fix bugs: Writer, Tester and Reviewer agents, scored by an eval harness that plants 10 bugs. In progress. | Python · Claude API · Ollama |
 | 04 | [**Activity Tracker**](https://github.com/skeptre/activity-tracker-frontend) | Cross-platform step tracker with activity rings, workouts and a leaderboard. Year 2 team project, frontend redesigned in 2026. [Try the demo](https://activity-tracker.aliskepss.workers.dev). | React Native · Expo · TypeScript |
 | 05 | [**aliskeps.com**](https://github.com/skeptre/skeps) | My portfolio and notes, built on Next.js and served from Cloudflare Workers. | Next.js · TypeScript · Cloudflare |
@@ -22,7 +22,7 @@ Python · SQL / PostgreSQL · dbt · Microsoft Azure · TypeScript · React / Ne
 
 Nature photography · Astronomy · AI and machine learning · Cybersecurity · Calisthenics · Greek mythology · Rabbit holes into niche topics · Tinkering and self-hosting · Problem solving on [LeetCode](https://leetcode.com/u/skeps/)
 
-Reading: *Crime and Punishment* by Dostoevsky · Languages: English, Italian, Urdu, Punjabi, conversational French
+Reading: *Crime and Punishment* by Dostoevsky · Languages: English, Italian, Urdu, Punjabi, basic French
 
 ### Contact
 
